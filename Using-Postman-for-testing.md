@@ -8,3 +8,14 @@ VALUES
    'https://www.getpostman.com/oauth2/callback',
    'upload_map upload_mod read_achievements write_achievements read_events write_events');
 ```
+
+Then, get an authentication token:
+
+Token Name: `faf-java-api`
+Auth URL: `http://localhost:8010/oauth/authorize`
+Access token URL: `http://localhost:8010/oauth/token`
+Client ID: `postman`
+Client Secret: `postman`
+Scope: `upload_map upload_mod read_achievements write_achievements read_events write_events`
+Grant Type: `Authorization Code`
+Request access token locally: `Checked`
