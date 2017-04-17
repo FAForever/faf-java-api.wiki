@@ -6,5 +6,5 @@ INSERT INTO oauth_clients (id, name, client_secret, client_type, redirect_uris, 
 VALUES
   ('postman', 'postman', 'postman', 'public', 'https://www.getpostman.com/oauth2/callback',
    'https://www.getpostman.com/oauth2/callback',
-   'upload_map upload_mod read_achievement write_achievement read_event write_event');
+   'upload_map upload_mod read_achievements write_achievements read_events write_events');
 ```
