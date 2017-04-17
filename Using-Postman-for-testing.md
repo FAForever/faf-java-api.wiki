@@ -1,3 +1,4 @@
+# OAuth
 In order to authenticate with Postman, it needs to be added as an OAuth client first:
 
 ```
