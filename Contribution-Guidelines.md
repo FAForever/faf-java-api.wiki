@@ -1,0 +1,1 @@
+See https://github.com/FAForever/java-guidelines/wiki/Contribution-Guidelines
