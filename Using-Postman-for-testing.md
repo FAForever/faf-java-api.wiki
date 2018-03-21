@@ -16,7 +16,7 @@ Auth URL: `http://localhost:8010/oauth/authorize`<br>
 Access token URL: `http://localhost:8010/oauth/token`<br>
 Client ID: `postman`<br>
 Client Secret: `postman`<br>
-Scope: `upload_map upload_mod read_achievements write_achievements read_events write_events`<br>
+Scope: `upload_map, upload_mod, read_achievements, write_achievements, read_events, write_events`<br>
 Grant Type: `Authorization Code`<br>
 Request access token locally: `Checked`<br>
 
