@@ -1,5 +1,5 @@
 # Swagger documentation
-You wanna know what routes there are? [See the swagger docs](api.faforever.com). The documentation shows all possible ways to access, push and change data via the java-api. However it is a little overwhelming 
+You wanna know what routes there are? [See the swagger docs](api.faforever.com). The documentation shows all possible ways to access, push and change data via the java-api. However it is a little overwhelming.
 # Authentificating
 The java-api uses [oauth2](https://www.youtube.com/watch?v=CPbvxxslDTU).See [using postman](https://github.com/FAForever/faf-java-api/wiki/Using-Postman-for-testing) for Authorization Server routes. 
 # Two types of resource routes
