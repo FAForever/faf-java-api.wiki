@@ -1,6 +1,6 @@
 # OAuth
 In order to authenticate with Postman, it needs to be added as an OAuth client first.
-You can skip this if you loaded the `test-data.sql` into the database. Otherwise invoke the following sqp:
+You can skip this if you loaded the `test-data.sql` into the database. Otherwise invoke the following sql:
 
 ```
 INSERT INTO oauth_clients (id, name, client_secret, client_type, redirect_uris, default_redirect_uri, default_scope)
