@@ -20,7 +20,7 @@ Access token URL: `http://localhost:8010/oauth/token`<br>
 Client ID: `postman`<br>
 Client Secret: `postman`<br>
 Scope: leave it empty (will use default scope)<br>
-State: leave it empty
+State: leave it empty<br>
 Client Authentication: `Send client credentials in body`<br>
 
 Afterwards, make sure you use the token for your requests and refresh it as required.
